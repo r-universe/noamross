@@ -8,9 +8,15 @@
 [submodule "airtable2"]
 	path = airtable2
 	url = https://github.com/noamross/airtable2
+[submodule "crew.gha"]
+	path = crew.gha
+	url = https://github.com/noamross/crew.gha
 [submodule "duckspending"]
 	path = duckspending
-	url = https://usaspending.grant-witness.us/r-package/duckspending.git
+	url = https://usaspending.grantwitness.org/r-package/duckspending.git
 [submodule "mgcv"]
 	path = mgcv
 	url = https://github.com/noamross/mgcv
+[submodule "tarchive"]
+	path = tarchive
+	url = https://github.com/noamross/tarchive
